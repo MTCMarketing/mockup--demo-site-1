@@ -1,0 +1,25 @@
+{
+  "template": "harborline-plumbing",
+  "subdomain": "demo-site-1",
+  "business": {
+    "name": "Demo Site One Plumbing",
+    "owner": "Sam Rivera",
+    "phone": "(425) 555-0101",
+    "email": "hello@example.com",
+    "address": "100 Main St, Everett, WA 98201",
+    "trade": "Plumbing",
+    "region": "Everett, WA",
+    "slogan": "Fixed right the first time.",
+    "areas": [
+      "Everett",
+      "Mukilteo",
+      "Mill Creek"
+    ],
+    "services": [
+      "Leak repair",
+      "Water heaters",
+      "Drain cleaning"
+    ]
+  },
+  "builtWith": "Harborline Plumbing"
+}
